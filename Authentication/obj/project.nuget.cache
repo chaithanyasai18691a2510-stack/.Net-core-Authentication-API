@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "iydYqVSDajE=",
+  "success": true,
+  "projectFilePath": "/Users/chaithanyasai/Projects/Authentication/Authentication/Authentication.csproj",
+  "expectedPackageFiles": [
+    "/Users/chaithanyasai/.nuget/packages/microsoft.aspnetcore.openapi/9.0.12/microsoft.aspnetcore.openapi.9.0.12.nupkg.sha512",
+    "/Users/chaithanyasai/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
