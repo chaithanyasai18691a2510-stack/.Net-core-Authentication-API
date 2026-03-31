@@ -1,0 +1,12 @@
+/Users/chaithanyasai/Projects/Authentication/Authentication.Application/bin/Debug/net9.0/Authentication.Application.deps.json
+/Users/chaithanyasai/Projects/Authentication/Authentication.Application/bin/Debug/net9.0/Authentication.Application.dll
+/Users/chaithanyasai/Projects/Authentication/Authentication.Application/bin/Debug/net9.0/Authentication.Application.pdb
+/Users/chaithanyasai/Projects/Authentication/Authentication.Application/obj/Debug/net9.0/Authentication.Application.csproj.AssemblyReference.cache
+/Users/chaithanyasai/Projects/Authentication/Authentication.Application/obj/Debug/net9.0/Authentication.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/chaithanyasai/Projects/Authentication/Authentication.Application/obj/Debug/net9.0/Authentication.Application.AssemblyInfoInputs.cache
+/Users/chaithanyasai/Projects/Authentication/Authentication.Application/obj/Debug/net9.0/Authentication.Application.AssemblyInfo.cs
+/Users/chaithanyasai/Projects/Authentication/Authentication.Application/obj/Debug/net9.0/Authentication.Application.csproj.CoreCompileInputs.cache
+/Users/chaithanyasai/Projects/Authentication/Authentication.Application/obj/Debug/net9.0/Authentication.Application.dll
+/Users/chaithanyasai/Projects/Authentication/Authentication.Application/obj/Debug/net9.0/refint/Authentication.Application.dll
+/Users/chaithanyasai/Projects/Authentication/Authentication.Application/obj/Debug/net9.0/Authentication.Application.pdb
+/Users/chaithanyasai/Projects/Authentication/Authentication.Application/obj/Debug/net9.0/ref/Authentication.Application.dll

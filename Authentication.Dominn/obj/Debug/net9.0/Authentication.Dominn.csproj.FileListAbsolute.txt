@@ -1,0 +1,12 @@
+/Users/chaithanyasai/Projects/Authentication/Authentication.Dominn/bin/Debug/net9.0/Authentication.Dominn.deps.json
+/Users/chaithanyasai/Projects/Authentication/Authentication.Dominn/bin/Debug/net9.0/Authentication.Dominn.dll
+/Users/chaithanyasai/Projects/Authentication/Authentication.Dominn/bin/Debug/net9.0/Authentication.Dominn.pdb
+/Users/chaithanyasai/Projects/Authentication/Authentication.Dominn/obj/Debug/net9.0/Authentication.Dominn.csproj.AssemblyReference.cache
+/Users/chaithanyasai/Projects/Authentication/Authentication.Dominn/obj/Debug/net9.0/Authentication.Dominn.GeneratedMSBuildEditorConfig.editorconfig
+/Users/chaithanyasai/Projects/Authentication/Authentication.Dominn/obj/Debug/net9.0/Authentication.Dominn.AssemblyInfoInputs.cache
+/Users/chaithanyasai/Projects/Authentication/Authentication.Dominn/obj/Debug/net9.0/Authentication.Dominn.AssemblyInfo.cs
+/Users/chaithanyasai/Projects/Authentication/Authentication.Dominn/obj/Debug/net9.0/Authentication.Dominn.csproj.CoreCompileInputs.cache
+/Users/chaithanyasai/Projects/Authentication/Authentication.Dominn/obj/Debug/net9.0/Authentication.Dominn.dll
+/Users/chaithanyasai/Projects/Authentication/Authentication.Dominn/obj/Debug/net9.0/refint/Authentication.Dominn.dll
+/Users/chaithanyasai/Projects/Authentication/Authentication.Dominn/obj/Debug/net9.0/Authentication.Dominn.pdb
+/Users/chaithanyasai/Projects/Authentication/Authentication.Dominn/obj/Debug/net9.0/ref/Authentication.Dominn.dll
